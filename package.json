@@ -1,0 +1,1 @@
+{"description":"One Word From Your Ex — make.fun bounty entry","engines":{"node":">=22"},"name":"one-word-from-your-ex","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
